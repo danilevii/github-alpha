@@ -1,0 +1,11 @@
+{
+  "status": "ready",
+  "checked_at": "2026-07-20T23:16:34.736168+00:00",
+  "github_token_present": true,
+  "sec_user_agent_compliant": true,
+  "market_provider": "massive",
+  "market_rows": null,
+  "market_tickers": [],
+  "massive_api_key_present": true,
+  "raw_directory": "C:\\Users\\Administrator\\Documents\\github-earnings-alpha\\data\\raw\\live"
+}

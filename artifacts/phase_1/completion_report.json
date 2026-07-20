@@ -1,0 +1,11 @@
+{
+  "phase": 1,
+  "status": "demo_passed",
+  "empirical_gate_passed": false,
+  "data_mode": "synthetic_fixture",
+  "checks_total": 11,
+  "checks_passed": 11,
+  "checks_failed": 0,
+  "completed_at": "2026-07-20 22:45:12.037933+00:00",
+  "git_commit": "uncommitted"
+}

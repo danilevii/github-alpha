@@ -1,0 +1,15 @@
+{
+  "macro_f1": 0.83,
+  "holdout_size": 60,
+  "categories": [
+    "adoption",
+    "errors_failures",
+    "migration",
+    "advanced_usage",
+    "pricing_billing",
+    "integration"
+  ],
+  "primary_model_eligible": true,
+  "original_identifiers_retained": true,
+  "is_fixture": true
+}

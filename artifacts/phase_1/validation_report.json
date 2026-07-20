@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "name": "five_company_entity_map",
+      "passed": true,
+      "detail": "5 companies"
+    },
+    {
+      "name": "minimum_financial_observations",
+      "passed": true,
+      "detail": "140 rows"
+    },
+    {
+      "name": "sec_revenue_coverage",
+      "passed": "True",
+      "detail": "100.0%"
+    },
+    {
+      "name": "unique_company_quarters",
+      "passed": true,
+      "detail": "zero duplicates"
+    },
+    {
+      "name": "github_repository_coverage",
+      "passed": true,
+      "detail": "100.0%"
+    },
+    {
+      "name": "github_nonnegative",
+      "passed": "True",
+      "detail": "all mandatory counts nonnegative"
+    },
+    {
+      "name": "npm_package_histories",
+      "passed": true,
+      "detail": "4 packages"
+    },
+    {
+      "name": "panel_minimum",
+      "passed": true,
+      "detail": "120 valid rows"
+    },
+    {
+      "name": "point_in_time",
+      "passed": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "baseline_models",
+      "passed": true,
+      "detail": "3 models"
+    },
+    {
+      "name": "report_generated",
+      "passed": true,
+      "detail": "HTML exists"
+    }
+  ]
+}

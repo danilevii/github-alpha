@@ -1,0 +1,11 @@
+{
+  "fixture": true,
+  "source": "synthetic-sec-contract-fixture",
+  "ticker": "MDB",
+  "cik": "0001441816",
+  "accession_number": "0001441816-22-000015",
+  "accepted": "2022-11-02T00:00:00",
+  "facts": {
+    "RevenueFromContractWithCustomerExcludingAssessedTax": 346.3043706417393
+  }
+}

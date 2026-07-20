@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "name": "research_api",
+      "passed": true,
+      "detail": "10 endpoints"
+    },
+    {
+      "name": "company_pages",
+      "passed": true,
+      "detail": "25 selectable company views"
+    },
+    {
+      "name": "missing_states",
+      "passed": true,
+      "detail": "404 and 503 schemas implemented"
+    },
+    {
+      "name": "model_and_placebo_comparison",
+      "passed": true,
+      "detail": "both visible"
+    },
+    {
+      "name": "methodology_config_linked",
+      "passed": true,
+      "detail": "machine-readable references"
+    },
+    {
+      "name": "credential_free_demo",
+      "passed": true,
+      "detail": "synthetic substitute"
+    },
+    {
+      "name": "security_controls",
+      "passed": true,
+      "detail": "validated inputs, fixed paths, restricted CORS, rate limit"
+    },
+    {
+      "name": "generated_report",
+      "passed": true,
+      "detail": "artifact-derived statistics"
+    },
+    {
+      "name": "no_unsupported_claims",
+      "passed": true,
+      "detail": "limitations displayed"
+    },
+    {
+      "name": "health_check",
+      "passed": true,
+      "detail": "health schema exists"
+    }
+  ]
+}

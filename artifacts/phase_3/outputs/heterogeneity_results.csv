@@ -1,0 +1,7 @@
+subgroup,observations,companies,sufficient,adoption_correlation,confidence_interval
+developer_first,312,13,True,0.06597726462473605,reported in interaction model
+diversified,288,12,True,0.055469511681486686,reported in interaction model
+large_firm_proxy,312,13,True,0.10171765369798143,reported in interaction model
+small_firm_proxy,288,12,True,0.0013250747584182222,reported in interaction model
+pre_2020,200,25,True,0.35140655249107594,reported in interaction model
+post_2020,400,25,True,0.02806713958580832,reported in interaction model

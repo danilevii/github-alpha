@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "created_at": "2026-07-20T22:45:12.870153+00:00",
+  "files": {
+    "configs/universe.yaml": "46ec01eed6bcd978ca877a12760528ba83d10ea2f708d4085a7d9ec69e2c224a",
+    "configs/feature_families.yaml": "8dac829513719862e2f4d04144e74371aa6cc532ff8972eb1dfb1be7ed6546dc",
+    "research/hypotheses.yaml": "e392f5e8b629018c538a458669582fac5e1b36c65a6878a5842a06ad39f7f77b",
+    "data/processed/research_panel.parquet": "b82baf172cb12ba3629a55861ee345e9a515039a9fea46776d98d43071c21824",
+    "artifacts/phase_3/final_test_manifest.json": "c834cfe61ec04e0ba776abb176535ab0fe97e3ee445e5b7c7a3a3a14df472ecf",
+    "artifacts/phase_4/outputs/final_report.md": "730281f7d475b51d327375222029cbc89efccc29a0881fbc2ab82991a9ada781"
+  }
+}

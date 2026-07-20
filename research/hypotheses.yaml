@@ -1,0 +1,13 @@
+registry_version: "1.0.0"
+frozen_at: "2026-07-20T22:40:00Z"
+development_period: "2019-2023"
+validation_period: "2024"
+final_test_period: "2025"
+hypotheses:
+  - {id: H1, type: primary, mechanism: "External ecosystem participation precedes adoption", target: revenue_growth_acceleration, features: [external_contributor_share], expected_sign: positive, lead_window: 90d, statistical_test: clustered_panel_regression, primary_model: full_open_source, rejection_criterion: "BH-adjusted p >= 0.05", status: frozen}
+  - {id: H2, type: primary, mechanism: "Package adoption is closer to usage than code production", target: revenue_growth_acceleration, features: [npm_growth], expected_sign: positive, lead_window: 90d, statistical_test: clustered_panel_regression, primary_model: full_open_source, rejection_criterion: "BH-adjusted p >= 0.05", status: frozen}
+  - {id: H3, type: primary, mechanism: "Commercial documentation signals expansion", target: revenue_growth_acceleration, features: [documentation_expansion], expected_sign: positive, lead_window: 90d, statistical_test: clustered_panel_regression, primary_model: full_open_source, rejection_criterion: "BH-adjusted p >= 0.05", status: frozen}
+  - {id: H4, type: primary, mechanism: "Adoption with controlled failure volume is favorable", target: revenue_growth_acceleration, features: [stackoverflow_adoption, stackoverflow_failure], expected_sign: positive, lead_window: 90d, statistical_test: interaction_regression, primary_model: full_open_source, rejection_criterion: "BH-adjusted p >= 0.05", status: frozen}
+  - {id: H5, type: primary, mechanism: "Ecosystem friction offsets adoption", target: revenue_growth_acceleration, features: [issue_backlog, pr_merge_time], expected_sign: negative, lead_window: 90d, statistical_test: clustered_panel_regression, primary_model: full_open_source, rejection_criterion: "BH-adjusted p >= 0.05", status: frozen}
+  - {id: H6, type: exploratory, mechanism: "Developer-first firms expose more economically linked activity", target: revenue_growth_acceleration, features: [developer_first], expected_sign: positive, lead_window: 90d, statistical_test: interaction_regression, primary_model: full_open_source, rejection_criterion: exploratory, status: frozen}
+

@@ -1,0 +1,33 @@
+version: "1.0.0"
+selection_frozen_at: "2026-07-20T00:00:00Z"
+selection_rule: "Public developer-facing company with attributable repositories, >=8 quarters, >=24 OSS months, and documented product linkage"
+companies:
+  - {ticker: NET, name: Cloudflare, repo: cloudflare/workerd, confidence: high, sector: cloud, developer_first: true}
+  - {ticker: MDB, name: MongoDB, repo: mongodb/mongo, confidence: high, sector: database, developer_first: true}
+  - {ticker: ESTC, name: Elastic, repo: elastic/elasticsearch, confidence: high, sector: observability, developer_first: true}
+  - {ticker: GTLB, name: GitLab, repo: gitlabhq/gitlabhq, confidence: high, sector: devtools, developer_first: true}
+  - {ticker: SHOP, name: Shopify, repo: Shopify/hydrogen, confidence: high, sector: commerce, developer_first: false}
+  - {ticker: MSFT, name: Microsoft, repo: microsoft/vscode, confidence: high, sector: diversified, developer_first: false}
+  - {ticker: GOOGL, name: Alphabet, repo: tensorflow/tensorflow, confidence: high, sector: diversified, developer_first: false}
+  - {ticker: AMZN, name: Amazon, repo: aws/aws-sdk-js-v3, confidence: high, sector: cloud, developer_first: false}
+  - {ticker: DDOG, name: Datadog, repo: DataDog/datadog-agent, confidence: high, sector: observability, developer_first: true}
+  - {ticker: CFLT, name: Confluent, repo: confluentinc/kafka-rest, confidence: high, sector: data, developer_first: true}
+  - {ticker: TWLO, name: Twilio, repo: twilio/twilio-node, confidence: high, sector: api, developer_first: true}
+  - {ticker: SQ, name: Block, repo: square/okhttp, confidence: medium, sector: fintech, developer_first: false}
+  - {ticker: FSLY, name: Fastly, repo: fastly/cli, confidence: high, sector: cloud, developer_first: true}
+  - {ticker: SNOW, name: Snowflake, repo: snowflakedb/snowpark-python, confidence: high, sector: data, developer_first: true}
+  - {ticker: CRWD, name: CrowdStrike, repo: CrowdStrike/falconpy, confidence: high, sector: security, developer_first: true}
+  - {ticker: PANW, name: Palo Alto Networks, repo: PaloAltoNetworks/pan-os-python, confidence: high, sector: security, developer_first: false}
+  - {ticker: OKTA, name: Okta, repo: okta/okta-sdk-java, confidence: high, sector: security, developer_first: true}
+  - {ticker: ZS, name: Zscaler, repo: zscaler/zscaler-sdk-python, confidence: high, sector: security, developer_first: true}
+  - {ticker: DOCU, name: DocuSign, repo: docusign/docusign-esign-node-client, confidence: high, sector: enterprise, developer_first: false}
+  - {ticker: HUBS, name: HubSpot, repo: HubSpot/hubspot-api-python, confidence: high, sector: enterprise, developer_first: false}
+  - {ticker: TEAM, name: Atlassian, repo: atlassian-api/atlassian-python-api, confidence: medium, sector: devtools, developer_first: true}
+  - {ticker: NOW, name: ServiceNow, repo: ServiceNow/devtraining-needit-quebec, confidence: medium, sector: enterprise, developer_first: false}
+  - {ticker: ORCL, name: Oracle, repo: oracle/oci-python-sdk, confidence: high, sector: database, developer_first: false}
+  - {ticker: IBM, name: IBM, repo: IBM/ibm-cloud-sdk-core, confidence: high, sector: diversified, developer_first: false}
+  - {ticker: SAP, name: SAP, repo: SAP/cloud-sdk-js, confidence: high, sector: enterprise, developer_first: false}
+excluded:
+  - {ticker: HCP, reason: "Acquired; retained in candidate registry but insufficient standalone final-test history"}
+  - {ticker: SPLK, reason: "Acquired; retained in candidate registry but current fixture lacks comparable ownership history"}
+

@@ -1,0 +1,65 @@
+version: "1.0.0"
+pilot:
+  - ticker: NET
+    name: Cloudflare
+    cik: "0001477333"
+    github_orgs: [cloudflare]
+    repositories:
+      - {name: cloudflare/workerd, ownership_start: "2022-09-13", ownership_end: null, product: Workers}
+      - {name: cloudflare/wrangler2, ownership_start: "2018-01-01", ownership_end: null, product: Workers}
+    excluded_repositories: [cloudflare/employee-directory]
+    npm_packages: [wrangler]
+    ipo_date: "2019-09-13"
+    fiscal_year_end: "12-31"
+    mapping_confidence: high
+    evidence_source: "https://github.com/cloudflare"
+  - ticker: MDB
+    name: MongoDB
+    cik: "0001441816"
+    github_orgs: [mongodb]
+    repositories:
+      - {name: mongodb/mongo, ownership_start: "2007-10-01", ownership_end: null, product: MongoDB}
+    excluded_repositories: []
+    npm_packages: [mongodb]
+    ipo_date: "2017-10-19"
+    fiscal_year_end: "01-31"
+    mapping_confidence: high
+    evidence_source: "https://github.com/mongodb"
+  - ticker: ESTC
+    name: Elastic
+    cik: "0001707753"
+    github_orgs: [elastic]
+    repositories:
+      - {name: elastic/elasticsearch, ownership_start: "2010-02-08", ownership_end: null, product: Elasticsearch}
+    excluded_repositories: []
+    npm_packages: ["@elastic/elasticsearch"]
+    ipo_date: "2018-10-05"
+    fiscal_year_end: "04-30"
+    mapping_confidence: high
+    evidence_source: "https://github.com/elastic"
+  - ticker: DDOG
+    name: Datadog
+    cik: "0001561550"
+    github_orgs: [DataDog]
+    repositories:
+      - {name: DataDog/datadog-agent, ownership_start: "2016-01-01", ownership_end: null, product: Datadog Agent}
+    excluded_repositories: []
+    npm_packages: [dd-trace]
+    ipo_date: "2019-09-19"
+    fiscal_year_end: "12-31"
+    mapping_confidence: high
+    evidence_source: "https://github.com/DataDog/datadog-agent"
+    replacement_reason: "GitLab's GitHub mirror had no activity in the 2023-2026 pilot window; primary development occurs on GitLab.com"
+  - ticker: SHOP
+    name: Shopify
+    cik: "0001594805"
+    github_orgs: [Shopify]
+    repositories:
+      - {name: Shopify/hydrogen, ownership_start: "2021-06-23", ownership_end: null, product: Hydrogen}
+      - {name: Shopify/shopify-api-js, ownership_start: "2019-01-01", ownership_end: null, product: Shopify API}
+    excluded_repositories: []
+    npm_packages: ["@shopify/shopify-api"]
+    ipo_date: "2015-05-21"
+    fiscal_year_end: "12-31"
+    mapping_confidence: high
+    evidence_source: "https://github.com/Shopify"

@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "repository": "mongodb/mongo",
+  "week": "2025-09-14",
+  "commits": 21,
+  "contributors": 4,
+  "releases": 1
+}

@@ -1,0 +1,13 @@
+{
+  "phase": 1,
+  "status": "blocked",
+  "empirical_gate_passed": false,
+  "checks_total": 6,
+  "checks_passed": 5,
+  "checks_failed": 1,
+  "failed_checks": [
+    "sec_financials"
+  ],
+  "completed_at": "2026-07-20 23:15:23.788694+00:00",
+  "smallest_unblock": "Run the SEC collector from an IP permitted by sec.gov and copy the immutable raw cache"
+}

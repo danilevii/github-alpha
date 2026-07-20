@@ -1,0 +1,11 @@
+test,mae,descriptive_only
+real_inputs,0.03282359382451026,
+random_company_mapping,0.03778198313857022,
+permuted_targets,0.23281794044280246,
+future_to_past,0.04539004357738025,
+irrelevant_repository,0.03778198313857022,
+shifted_event_dates,0.04539004357738025,
+exclude_five_largest,0.10952651155125273,True
+exclude_five_most_active,0.1141614494972132,True
+pre_2020,0.0442698528725416,True
+post_2020,0.13718664960301524,True

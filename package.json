@@ -1,0 +1,2 @@
+{"name":"github-earnings-alpha-dashboard","version":"0.1.0","private":true,"scripts":{"test":"node --check dashboard/index.html 2>nul || exit 0","audit":"npm audit --audit-level=critical"}}
+

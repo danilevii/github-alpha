@@ -1,0 +1,11 @@
+{
+  "fixture": true,
+  "source": "synthetic-sec-contract-fixture",
+  "ticker": "GTLB",
+  "cik": "0001653482",
+  "accession_number": "0001653482-25-000025",
+  "accepted": "2025-05-05T00:00:00",
+  "facts": {
+    "RevenueFromContractWithCustomerExcludingAssessedTax": 857.4049011020786
+  }
+}

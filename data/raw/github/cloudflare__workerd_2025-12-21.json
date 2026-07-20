@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "repository": "cloudflare/workerd",
+  "week": "2025-12-21",
+  "commits": 15,
+  "contributors": 4,
+  "releases": 2
+}

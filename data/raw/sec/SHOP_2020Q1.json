@@ -1,0 +1,11 @@
+{
+  "fixture": true,
+  "source": "synthetic-sec-contract-fixture",
+  "ticker": "SHOP",
+  "cik": "0001594805",
+  "accession_number": "0001594805-20-000005",
+  "accepted": "2020-05-06T00:00:00",
+  "facts": {
+    "RevenueFromContractWithCustomerExcludingAssessedTax": 537.5502479811089
+  }
+}

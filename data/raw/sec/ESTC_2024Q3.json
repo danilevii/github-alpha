@@ -1,0 +1,11 @@
+{
+  "fixture": true,
+  "source": "synthetic-sec-contract-fixture",
+  "ticker": "ESTC",
+  "cik": "0001707753",
+  "accession_number": "0001707753-24-000023",
+  "accepted": "2024-11-03T00:00:00",
+  "facts": {
+    "RevenueFromContractWithCustomerExcludingAssessedTax": 653.983368658087
+  }
+}

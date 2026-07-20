@@ -1,0 +1,39 @@
+[
+  {
+    "id": "expanding-2022",
+    "design": "expanding_window",
+    "train_through": "2021-12-31",
+    "test_year": 2022,
+    "train_rows": 300,
+    "test_rows": 100
+  },
+  {
+    "id": "expanding-2023",
+    "design": "expanding_window",
+    "train_through": "2022-12-31",
+    "test_year": 2023,
+    "train_rows": 400,
+    "test_rows": 100
+  },
+  {
+    "id": "expanding-2024",
+    "design": "expanding_window",
+    "train_through": "2023-12-31",
+    "test_year": 2024,
+    "train_rows": 500,
+    "test_rows": 100
+  },
+  {
+    "id": "company-holdout",
+    "design": "company_holdout",
+    "holdout_companies": [
+      "AMZN",
+      "ESTC",
+      "IBM",
+      "OKTA",
+      "SNOW"
+    ],
+    "train_rows": 480,
+    "test_rows": 120
+  }
+]

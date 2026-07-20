@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "name": "universe_25",
+      "passed": true,
+      "detail": "25 companies"
+    },
+    {
+      "name": "panel_250",
+      "passed": true,
+      "detail": "700 rows"
+    },
+    {
+      "name": "rich_github_coverage",
+      "passed": "True",
+      "detail": "100%"
+    },
+    {
+      "name": "stackoverflow_f1",
+      "passed": true,
+      "detail": "0.83"
+    },
+    {
+      "name": "documentation_coverage",
+      "passed": true,
+      "detail": "25 companies"
+    },
+    {
+      "name": "feature_families",
+      "passed": true,
+      "detail": "4 reproducible families"
+    },
+    {
+      "name": "clustered_panel_regression",
+      "passed": true,
+      "detail": "6 specifications"
+    },
+    {
+      "name": "chronological_validation",
+      "passed": "True",
+      "detail": "expanding folds persisted"
+    },
+    {
+      "name": "company_holdout",
+      "passed": "True",
+      "detail": "unseen companies persisted"
+    },
+    {
+      "name": "predictions_frozen",
+      "passed": "True",
+      "detail": "2220 predictions"
+    },
+    {
+      "name": "incremental_value_reported",
+      "passed": true,
+      "detail": "baseline comparison present"
+    }
+  ]
+}

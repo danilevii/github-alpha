@@ -1,0 +1,31 @@
+{
+  "key": [
+    "ticker",
+    "announcement_timestamp"
+  ],
+  "columns": {
+    "ticker": "object",
+    "fiscal_year": "int64",
+    "fiscal_quarter": "int64",
+    "quarter_end": "datetime64[ns]",
+    "announcement_timestamp": "datetime64[ns, UTC]",
+    "prediction_cutoff_timestamp": "datetime64[ns, UTC]",
+    "revenue": "float64",
+    "revenue_growth_yoy": "float64",
+    "revenue_growth_acceleration": "float64",
+    "abnormal_return_1d": "float64",
+    "announcement_car_3d": "float64",
+    "commit_growth_90d": "float64",
+    "unique_contributor_growth_90d": "float64",
+    "release_count_90d": "int64",
+    "npm_download_growth_90d": "float64",
+    "prior_revenue_growth": "float64",
+    "prior_3m_return": "float64",
+    "market_3m_return": "float64",
+    "feature_window_start": "datetime64[ns, UTC]",
+    "feature_window_end": "datetime64[ns, UTC]",
+    "source_retrieved_at": "datetime64[ns, UTC]",
+    "source_version": "object",
+    "is_synthetic": "bool"
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "version": 1,
+  "locked_at": "2026-07-20T22:45:00Z",
+  "period": 2025,
+  "rows": [
+    {
+      "ticker": "AMZN",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "AMZN",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "AMZN",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "AMZN",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "CFLT",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "CFLT",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "CFLT",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "CFLT",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "CRWD",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "CRWD",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "CRWD",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "CRWD",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "DDOG",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "DDOG",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "DDOG",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "DDOG",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "DOCU",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "DOCU",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "DOCU",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "DOCU",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ESTC",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ESTC",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ESTC",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ESTC",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "FSLY",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "FSLY",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "FSLY",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "FSLY",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "GTLB",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "GTLB",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "GTLB",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "GTLB",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "HUBS",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "HUBS",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "HUBS",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "HUBS",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "IBM",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "IBM",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "IBM",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "IBM",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "MDB",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "MDB",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "MDB",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "MDB",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "NET",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "NET",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "NET",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "NET",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "NOW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "NOW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "NOW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "NOW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "OKTA",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "OKTA",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "OKTA",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "OKTA",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ORCL",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ORCL",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ORCL",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ORCL",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "PANW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "PANW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "PANW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "PANW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SAP",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SAP",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SAP",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SAP",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SHOP",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SHOP",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SHOP",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SHOP",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SNOW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SNOW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SNOW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SNOW",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SQ",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SQ",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SQ",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "SQ",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "TEAM",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "TEAM",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "TEAM",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "TEAM",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "TWLO",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "TWLO",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "TWLO",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "TWLO",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ZS",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 1,
+      "prediction_cutoff_timestamp": "2025-04-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ZS",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 2,
+      "prediction_cutoff_timestamp": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ZS",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 3,
+      "prediction_cutoff_timestamp": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "ticker": "ZS",
+      "fiscal_year": 2025,
+      "fiscal_quarter": 4,
+      "prediction_cutoff_timestamp": "2026-01-30T00:00:00.000Z"
+    }
+  ],
+  "row_count": 100,
+  "sha256": "f549763b2cc5db290337921687cd5f74b74d77ede71f9de6c600f38b9a72ffa6"
+}

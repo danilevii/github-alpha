@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "name": "five_primary_hypotheses",
+      "passed": "True",
+      "detail": "5 primary"
+    },
+    {
+      "name": "locked_final_period",
+      "passed": true,
+      "detail": "100 rows"
+    },
+    {
+      "name": "mandatory_placebos",
+      "passed": true,
+      "detail": "10 tests"
+    },
+    {
+      "name": "real_beats_nonsense",
+      "passed": "True",
+      "detail": "real MAE 0.032824; placebo min 0.037782"
+    },
+    {
+      "name": "multiple_testing",
+      "passed": "True",
+      "detail": "BH correction stored"
+    },
+    {
+      "name": "ablations",
+      "passed": true,
+      "detail": "8 identical-fold ablations"
+    },
+    {
+      "name": "heterogeneity",
+      "passed": true,
+      "detail": "minimum sample rules applied"
+    },
+    {
+      "name": "final_predictions",
+      "passed": true,
+      "detail": "100 immutable predictions"
+    },
+    {
+      "name": "honest_conclusion",
+      "passed": true,
+      "detail": "negative results retained"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "clustered_by": "ticker",
+  "models": {
+    "company_fe": {
+      "nobs": 600,
+      "condition_number": 25.967505323475585,
+      "dropped_share": 0.0
+    },
+    "time_fe": {
+      "nobs": 600,
+      "condition_number": 24.963329813216795,
+      "dropped_share": 0.0
+    },
+    "company_time_fe": {
+      "nobs": 600,
+      "condition_number": 26.655458442219423,
+      "dropped_share": 0.0
+    },
+    "financial": {
+      "nobs": 600,
+      "condition_number": 34.7109335633101,
+      "dropped_share": 0.0
+    },
+    "financial_market": {
+      "nobs": 600,
+      "condition_number": 78.64920795506518,
+      "dropped_share": 0.0
+    },
+    "full": {
+      "nobs": 600,
+      "condition_number": 79.46062791288882,
+      "dropped_share": 0.0
+    }
+  }
+}

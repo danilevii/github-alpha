@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "repository": "gitlabhq/gitlabhq",
+  "week": "2019-09-22",
+  "commits": 20,
+  "contributors": 6,
+  "releases": 1
+}

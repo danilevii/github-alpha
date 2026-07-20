@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open-source signals & corporate growth</title>
+<style>
+:root{--ink:#17202a;--muted:#657383;--paper:#f6f3ec;--card:#fff;--accent:#166b5d;--line:#d8d2c5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header,main{max-width:1080px;margin:auto;padding:28px}header{padding-top:64px}h1{font:clamp(2.4rem,7vw,5.8rem)/.95 Georgia,serif;max-width:920px;margin:.2em 0}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase}.lede{max-width:700px;font-size:1.25rem;color:var(--muted)}
+.notice{border-left:4px solid #b66b19;padding:12px 18px;background:#fff8e8}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:32px 0}.card{background:var(--card);border:1px solid var(--line);padding:22px;border-radius:4px}
+select{font:inherit;padding:10px;width:100%;border:1px solid var(--line);background:white}.metric{font:2rem Georgia,serif;color:var(--accent)}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);font-size:.9rem}nav a{color:var(--accent);margin-right:18px}footer{color:var(--muted);margin:60px 0}
+</style></head><body><header><div class="eyebrow">Evidence-first research</div><h1>Can open-source adoption reveal corporate growth early?</h1>
+<p class="lede">A point-in-time test of production, adoption, expansion and friction signals against financial and market baselines.</p>
+<p class="notice"><strong>Demo data:</strong> deterministic synthetic fixtures validate the research pipeline. They are not real predictions or investment advice.</p></header>
+<main><nav><a href="#company">Company evidence</a><a href="#models">Model comparison</a><a href="/docs">API</a></nav>
+<section id="company"><h2>Company research</h2><select id="ticker"></select><div class="grid" id="scores"></div><div class="card"><h3>Latest point-in-time evidence</h3><div id="evidence">Loading…</div></div></section>
+<section id="models"><h2>Every model, including placebos</h2><p>No failed year or negative result is hidden.</p><div class="card" id="performance">Loading…</div></section>
+<section><h2>Methodology & limitations</h2><div class="grid"><div class="card"><h3>Point in time</h3><p>Features end before each event cutoff. Scaling, selection and model fitting occur only inside training folds.</p></div><div class="card"><h3>Validation</h3><p>Expanding windows, unseen-company holdout, clustered fixed effects, locked 2025 test, placebo mappings and BH correction.</p></div><div class="card"><h3>Known limits</h3><div id="limits"></div></div></div></section>
+<footer>Research software, not a causal claim or promise of profitability. <a href="/openapi.json">OpenAPI schema</a></footer></main>
+<script>
+const get=p=>fetch(p).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
+async function loadCompany(t){let [f,e]=await Promise.all([get(`/companies/${t}/features`),get(`/companies/${t}/evidence`)]);let last=f.records.at(-1);document.querySelector('#scores').innerHTML=['production','adoption','expansion','friction'].map(k=>`<div class=card><div class=eyebrow>${k}</div><div class=metric>${last[k+'_equal_weight'].toFixed(2)}σ</div><small>Cutoff ${new Date(last.prediction_cutoff_timestamp).toISOString().slice(0,10)}</small></div>`).join('');document.querySelector('#evidence').innerHTML='<pre>'+JSON.stringify(e.records.at(-1),null,2)+'</pre>'}
+async function init(){let cs=await get('/companies'),s=document.querySelector('#ticker');s.innerHTML=cs.map(c=>`<option>${c.ticker} — ${c.name}</option>`).join('');s.onchange=()=>loadCompany(s.value.split(' ')[0]);loadCompany(cs[0].ticker);let p=await get('/models/performance');document.querySelector('#performance').innerHTML='<table><tr><th>Type</th><th>Model/test</th><th>MAE</th></tr>'+p.records.map(r=>`<tr><td>${r.result_type}</td><td>${r.model||r.test}</td><td>${Number(r.mae).toFixed(4)}</td></tr>`).join('')+'</table>';let l=await get('/research/limitations');document.querySelector('#limits').innerHTML=l.records.map(x=>`<p>${x.text}</p>`).join('')};init();
+</script></body></html>
+

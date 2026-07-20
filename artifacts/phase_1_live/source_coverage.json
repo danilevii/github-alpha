@@ -1,0 +1,36 @@
+{
+  "data_mode": "observed",
+  "audited_at": "2026-07-20 23:15:23.786700+00:00",
+  "market": {
+    "rows": 2994,
+    "tickers": [
+      "DDOG",
+      "ESTC",
+      "MDB",
+      "NET",
+      "SHOP",
+      "SPY"
+    ],
+    "start": "2024-07-22",
+    "end": "2026-07-17",
+    "provider": "Massive free"
+  },
+  "github": {
+    "rows": 1065,
+    "repositories": 7,
+    "method": "GitHub contributor statistics and releases",
+    "limitations": [
+      "merge commits excluded",
+      "empty commits excluded",
+      "large-repository additions/deletions may be zeroed by GitHub"
+    ]
+  },
+  "npm": {
+    "rows": 6020,
+    "packages": 5
+  },
+  "sec": {
+    "available": false,
+    "error": "SEC official hosts returned HTTP 403 from execution IP"
+  }
+}

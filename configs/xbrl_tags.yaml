@@ -1,0 +1,8 @@
+revenue_priority:
+  - RevenueFromContractWithCustomerExcludingAssessedTax
+  - Revenues
+  - SalesRevenueNet
+operating_income: [OperatingIncomeLoss]
+net_income: [NetIncomeLoss]
+research_and_development: [ResearchAndDevelopmentExpense]
+

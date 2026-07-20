@@ -1,0 +1,7 @@
+{
+  "mae": 0.04107911233704452,
+  "rows": 100,
+  "manifest_sha256": "f549763b2cc5db290337921687cd5f74b74d77ede71f9de6c600f38b9a72ffa6",
+  "conclusion": "Synthetic fixtures show incremental signal; real-data inference remains unestablished.",
+  "negative_results_included": true
+}

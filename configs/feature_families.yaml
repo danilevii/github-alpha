@@ -1,0 +1,17 @@
+version: "1.0.0"
+normalization: training_fold_only_standard_scaler
+missing_policy: training_median_with_missing_indicator
+families:
+  production:
+    direction: positive
+    features: [commit_growth, contributor_growth, release_activity, pr_merge_rate, repository_breadth]
+  adoption:
+    direction: positive
+    features: [external_contributor_share, npm_growth, stackoverflow_adoption]
+  expansion:
+    direction: positive
+    features: [documentation_expansion, code_additions]
+  friction:
+    direction: negative
+    features: [issue_backlog, median_issue_age, pr_merge_time, stackoverflow_failure]
+

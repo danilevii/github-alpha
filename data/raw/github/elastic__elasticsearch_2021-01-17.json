@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "repository": "elastic/elasticsearch",
+  "week": "2021-01-17",
+  "commits": 20,
+  "contributors": 5,
+  "releases": 0
+}

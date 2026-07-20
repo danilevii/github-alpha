@@ -1,0 +1,9 @@
+{
+  "violations": 0,
+  "rules": [
+    "feature_window_end_before_announcement",
+    "historical_repository_ownership",
+    "lagged_financial_controls",
+    "pre_event_market_returns"
+  ]
+}
